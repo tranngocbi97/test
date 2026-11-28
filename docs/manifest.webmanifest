@@ -1,0 +1,31 @@
+{
+  "name": "MathVenture 1 — Toán Lớp 1",
+  "short_name": "MathVenture 1",
+  "description": "Ứng dụng học Toán lớp 1 theo chương trình GDPT 2018 (Kết nối tri thức, Chân trời sáng tạo, Cánh Diều)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FDFBF5",
+  "theme_color": "#7AE7C7",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}

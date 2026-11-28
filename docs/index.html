@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>MathVenture 1 — Toán Lớp 1</title>
+
+  <!-- iOS Safari Standalone App Tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="MathVenture 1" />
+  <meta name="theme-color" content="#7AE7C7" />
+  <link rel="apple-touch-icon" href="./icons/icon-1024.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <div id="app" class="app-shell">
+    <!-- Top Header / Chrome -->
+    <header id="top-bar" class="top-bar"></header>
+
+    <!-- iOS Install Banner (hidden once installed as standalone app) -->
+    <aside id="ios-install-banner" class="install-banner hidden" role="region" aria-label="Hướng dẫn cài lên iPhone">
+      <div class="install-banner-text">
+        <strong>Cài như app lên iPhone/iPad:</strong> Bấm nút <strong>Chia sẻ</strong> (ô vuông mũi tên lên) trên Safari &rarr; chọn <strong>Thêm vào Màn hình chính</strong>.
+      </div>
+      <button id="dismiss-install-btn" class="btn-icon-sm" type="button" aria-label="Đóng hướng dẫn">✕</button>
+    </aside>
+
+    <!-- Mascot Greeting / Prompt Bar -->
+    <section id="mascot-bar" class="mascot-bar" aria-live="polite"></section>
+
+    <!-- Main Dynamic Screen -->
+    <main id="main-stage" class="main-stage"></main>
+  </div>
+
+  <!-- Parent Settings Modal -->
+  <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settings-title">Góc Phụ Huynh</h2>
+        <button id="close-settings-btn" class="btn-child btn-sky" type="button">Xong</button>
+      </div>
+      <div class="modal-body">
+        <div class="setting-group">
+          <div class="setting-label">Bộ sách giáo khoa (GDPT 2018)</div>
+          <div id="textbook-options" class="textbook-pills"></div>
+        </div>
+        <div class="setting-group row-between">
+          <div>
+            <div class="setting-label">Mở khóa tất cả 5 đảo</div>
+            <div class="setting-sub">Dành cho phụ huynh / giáo viên xem trước</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="free-explore-toggle" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="setting-group">
+          <div class="setting-label">Tiến độ học tập</div>
+          <div id="progress-summary-list" class="progress-summary-list"></div>
+          <button id="reset-progress-btn" class="btn-child btn-pink full-width" type="button">Đặt lại tiến độ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Victory Modal -->
+  <div id="victory-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card victory-card">
+      <div id="victory-stars" class="victory-stars"></div>
+      <h2 class="victory-title">Tuyệt vời quá!</h2>
+      <p id="victory-subtitle" class="victory-sub"></p>
+      <div class="victory-actions">
+        <button id="victory-replay-btn" class="btn-child btn-sky" type="button">Chơi lại</button>
+        <button id="victory-map-btn" class="btn-child btn-mint" type="button">Về bản đồ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
